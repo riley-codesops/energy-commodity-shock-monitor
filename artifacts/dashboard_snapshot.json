@@ -1,0 +1,831 @@
+{
+  "dataset_summary": {
+    "product_count": 9,
+    "row_count": 5000,
+    "latest_trade_date": "2026-06-08",
+    "highest_volatility_product": "Kerosene-Type Jet Fuel",
+    "highest_z_score_product": "Carb Diesel"
+  },
+  "products": [
+    {
+      "product": "Carb Diesel",
+      "product_id": "EPD2DC",
+      "series": "Carb Diesel (LA/Gulf Coast)",
+      "series_id": "EER_EPD2DC_PF4_Y05LA_DPG",
+      "record_count": 451,
+      "start_date": "2024-08-12",
+      "end_date": "2026-06-08",
+      "latest_price": 3.714,
+      "price_unit_hint": "USD per gallon",
+      "day_change_pct": -0.04769230769230768,
+      "week_change_pct": -0.08948271635204702,
+      "ma_20": 4.15275,
+      "ma_60": 4.285416666666666,
+      "z_score_20": -2.711523269455207,
+      "trailing_20d_volatility": 0.031006767203866758,
+      "min_price": 1.953,
+      "max_price": 5.315,
+      "top_shocks": [
+        {
+          "trade_date": "2026-04-17",
+          "price": 3.536,
+          "previous_price": 4.211,
+          "daily_return": -0.1602944668724769,
+          "absolute_daily_return": 0.1602944668724769
+        },
+        {
+          "trade_date": "2026-03-24",
+          "price": 4.515,
+          "previous_price": 3.952,
+          "daily_return": 0.1424595141700404,
+          "absolute_daily_return": 0.1424595141700404
+        },
+        {
+          "trade_date": "2026-03-23",
+          "price": 3.952,
+          "previous_price": 4.477,
+          "daily_return": -0.11726602635693552,
+          "absolute_daily_return": 0.11726602635693552
+        },
+        {
+          "trade_date": "2026-03-02",
+          "price": 2.875,
+          "previous_price": 2.576,
+          "daily_return": 0.11607142857142855,
+          "absolute_daily_return": 0.11607142857142855
+        },
+        {
+          "trade_date": "2026-03-11",
+          "price": 3.661,
+          "previous_price": 3.316,
+          "daily_return": 0.10404101326899885,
+          "absolute_daily_return": 0.10404101326899885
+        },
+        {
+          "trade_date": "2026-03-09",
+          "price": 3.218,
+          "previous_price": 3.582,
+          "daily_return": -0.1016192071468453,
+          "absolute_daily_return": 0.1016192071468453
+        },
+        {
+          "trade_date": "2026-03-27",
+          "price": 5.315,
+          "previous_price": 4.845,
+          "daily_return": 0.09700722394220859,
+          "absolute_daily_return": 0.09700722394220859
+        },
+        {
+          "trade_date": "2026-03-18",
+          "price": 4.193,
+          "previous_price": 3.828,
+          "daily_return": 0.09535005224660391,
+          "absolute_daily_return": 0.09535005224660391
+        },
+        {
+          "trade_date": "2026-03-03",
+          "price": 3.124,
+          "previous_price": 2.875,
+          "daily_return": 0.08660869565217395,
+          "absolute_daily_return": 0.08660869565217395
+        },
+        {
+          "trade_date": "2026-04-02",
+          "price": 5.219,
+          "previous_price": 4.806,
+          "daily_return": 0.08593424885559722,
+          "absolute_daily_return": 0.08593424885559722
+        }
+      ]
+    },
+    {
+      "product": "Conventional Regular Gasoline",
+      "product_id": "EPMRU",
+      "series": "Conventional Regular Gasoline (NY)",
+      "series_id": "EER_EPMRU_PF4_Y35NY_DPG",
+      "record_count": 908,
+      "start_date": "2024-08-13",
+      "end_date": "2026-06-08",
+      "latest_price": 3.154,
+      "price_unit_hint": "USD per gallon",
+      "day_change_pct": 0.0344375204985241,
+      "week_change_pct": 0.041955731747604814,
+      "ma_20": 3.1512,
+      "ma_60": 3.465933333333333,
+      "z_score_20": 0.033102939955361545,
+      "trailing_20d_volatility": 0.04377005730583975,
+      "min_price": 1.649,
+      "max_price": 3.843,
+      "top_shocks": [
+        {
+          "trade_date": "2026-02-20",
+          "price": 2.004,
+          "previous_price": 1.716,
+          "daily_return": 0.16783216783216787,
+          "absolute_daily_return": 0.16783216783216787
+        },
+        {
+          "trade_date": "2026-02-18",
+          "price": 1.977,
+          "previous_price": 1.699,
+          "daily_return": 0.16362566215420837,
+          "absolute_daily_return": 0.16362566215420837
+        },
+        {
+          "trade_date": "2026-02-19",
+          "price": 2.015,
+          "previous_price": 1.737,
+          "daily_return": 0.16004605641911343,
+          "absolute_daily_return": 0.16004605641911343
+        },
+        {
+          "trade_date": "2026-02-20",
+          "price": 1.716,
+          "previous_price": 2.015,
+          "daily_return": -0.14838709677419362,
+          "absolute_daily_return": 0.14838709677419362
+        },
+        {
+          "trade_date": "2026-02-24",
+          "price": 2.005,
+          "previous_price": 1.758,
+          "daily_return": 0.14050056882821382,
+          "absolute_daily_return": 0.14050056882821382
+        },
+        {
+          "trade_date": "2024-10-28",
+          "price": 1.889,
+          "previous_price": 2.185,
+          "daily_return": -0.13546910755148742,
+          "absolute_daily_return": 0.13546910755148742
+        },
+        {
+          "trade_date": "2026-02-23",
+          "price": 2.003,
+          "previous_price": 1.768,
+          "daily_return": 0.13291855203619915,
+          "absolute_daily_return": 0.13291855203619915
+        },
+        {
+          "trade_date": "2026-02-25",
+          "price": 2.002,
+          "previous_price": 1.777,
+          "daily_return": 0.12661789532920645,
+          "absolute_daily_return": 0.12661789532920645
+        },
+        {
+          "trade_date": "2026-02-26",
+          "price": 2.048,
+          "previous_price": 1.823,
+          "daily_return": 0.12342292923752063,
+          "absolute_daily_return": 0.12342292923752063
+        },
+        {
+          "trade_date": "2026-02-24",
+          "price": 1.758,
+          "previous_price": 2.003,
+          "daily_return": -0.12231652521218177,
+          "absolute_daily_return": 0.12231652521218177
+        }
+      ]
+    },
+    {
+      "product": "Kerosene-Type Jet Fuel",
+      "product_id": "EPJK",
+      "series": "Kerosene-Type Jet Fuel (Gulf Coast)",
+      "series_id": "EER_EPJK_PF4_RGC_DPG",
+      "record_count": 455,
+      "start_date": "2024-08-12",
+      "end_date": "2026-06-08",
+      "latest_price": 3.494,
+      "price_unit_hint": "USD per gallon",
+      "day_change_pct": 0.07507692307692314,
+      "week_change_pct": 0.04019053289669551,
+      "ma_20": 3.7431,
+      "ma_60": 3.8987333333333334,
+      "z_score_20": -0.6192348089779924,
+      "trailing_20d_volatility": 0.048499602940207776,
+      "min_price": 1.819,
+      "max_price": 4.454,
+      "top_shocks": [
+        {
+          "trade_date": "2026-05-26",
+          "price": 3.392,
+          "previous_price": 3.987,
+          "daily_return": -0.14923501379483325,
+          "absolute_daily_return": 0.14923501379483325
+        },
+        {
+          "trade_date": "2026-03-02",
+          "price": 2.738,
+          "previous_price": 2.428,
+          "daily_return": 0.12767710049423397,
+          "absolute_daily_return": 0.12767710049423397
+        },
+        {
+          "trade_date": "2026-03-23",
+          "price": 3.929,
+          "previous_price": 4.454,
+          "daily_return": -0.11787157611136057,
+          "absolute_daily_return": 0.11787157611136057
+        },
+        {
+          "trade_date": "2026-03-11",
+          "price": 3.544,
+          "previous_price": 3.199,
+          "daily_return": 0.10784620193810572,
+          "absolute_daily_return": 0.10784620193810572
+        },
+        {
+          "trade_date": "2026-04-02",
+          "price": 4.252,
+          "previous_price": 3.839,
+          "daily_return": 0.1075800989841104,
+          "absolute_daily_return": 0.1075800989841104
+        },
+        {
+          "trade_date": "2026-04-17",
+          "price": 3.493,
+          "previous_price": 3.864,
+          "daily_return": -0.09601449275362318,
+          "absolute_daily_return": 0.09601449275362318
+        },
+        {
+          "trade_date": "2026-03-18",
+          "price": 4.171,
+          "previous_price": 3.806,
+          "daily_return": 0.09590120861797168,
+          "absolute_daily_return": 0.09590120861797168
+        },
+        {
+          "trade_date": "2026-03-09",
+          "price": 3.1,
+          "previous_price": 3.424,
+          "daily_return": -0.09462616822429902,
+          "absolute_daily_return": 0.09462616822429902
+        },
+        {
+          "trade_date": "2025-06-23",
+          "price": 2.132,
+          "previous_price": 2.349,
+          "daily_return": -0.09237973605789701,
+          "absolute_daily_return": 0.09237973605789701
+        },
+        {
+          "trade_date": "2025-06-13",
+          "price": 2.202,
+          "previous_price": 2.02,
+          "daily_return": 0.09009900990099007,
+          "absolute_daily_return": 0.09009900990099007
+        }
+      ]
+    },
+    {
+      "product": "No 2 Diesel Low Sulfur (0-15 ppm)",
+      "product_id": "EPD2DXL0",
+      "series": "No 2 Diesel Low Sulfur (NY)",
+      "series_id": "EER_EPD2DXL0_PF4_Y35NY_DPG",
+      "record_count": 910,
+      "start_date": "2024-08-12",
+      "end_date": "2026-06-08",
+      "latest_price": 3.587,
+      "price_unit_hint": "USD per gallon",
+      "day_change_pct": 0.017011624610150284,
+      "week_change_pct": -0.012933406714364257,
+      "ma_20": 3.6377,
+      "ma_60": 3.88695,
+      "z_score_20": -0.5530931397520367,
+      "trailing_20d_volatility": 0.029662241234312083,
+      "min_price": 1.907,
+      "max_price": 4.712,
+      "top_shocks": [
+        {
+          "trade_date": "2026-02-02",
+          "price": 2.08,
+          "previous_price": 2.482,
+          "daily_return": -0.16196615632554395,
+          "absolute_daily_return": 0.16196615632554395
+        },
+        {
+          "trade_date": "2025-02-13",
+          "price": 2.7,
+          "previous_price": 2.369,
+          "daily_return": 0.1397214014352047,
+          "absolute_daily_return": 0.1397214014352047
+        },
+        {
+          "trade_date": "2026-04-17",
+          "price": 3.346,
+          "previous_price": 3.854,
+          "daily_return": -0.131811105345096,
+          "absolute_daily_return": 0.131811105345096
+        },
+        {
+          "trade_date": "2026-03-09",
+          "price": 3.218,
+          "previous_price": 3.682,
+          "daily_return": -0.12601846822379142,
+          "absolute_daily_return": 0.12601846822379142
+        },
+        {
+          "trade_date": "2025-02-14",
+          "price": 2.363,
+          "previous_price": 2.7,
+          "daily_return": -0.12481481481481488,
+          "absolute_daily_return": 0.12481481481481488
+        },
+        {
+          "trade_date": "2026-03-23",
+          "price": 4.132,
+          "previous_price": 4.712,
+          "daily_return": -0.12308998302207133,
+          "absolute_daily_return": 0.12308998302207133
+        },
+        {
+          "trade_date": "2026-04-08",
+          "price": 3.835,
+          "previous_price": 4.358,
+          "daily_return": -0.12000917852225786,
+          "absolute_daily_return": 0.12000917852225786
+        },
+        {
+          "trade_date": "2026-02-12",
+          "price": 2.105,
+          "previous_price": 2.391,
+          "daily_return": -0.11961522375575075,
+          "absolute_daily_return": 0.11961522375575075
+        },
+        {
+          "trade_date": "2025-12-16",
+          "price": 1.974,
+          "previous_price": 2.229,
+          "daily_return": -0.1144010767160162,
+          "absolute_daily_return": 0.1144010767160162
+        },
+        {
+          "trade_date": "2026-02-09",
+          "price": 2.375,
+          "previous_price": 2.135,
+          "daily_return": 0.11241217798594859,
+          "absolute_daily_return": 0.11241217798594859
+        }
+      ]
+    },
+    {
+      "product": "No 2 Fuel Oil / Heating Oil",
+      "product_id": "EPD2F",
+      "series": "No 2 Fuel Oil (NY)",
+      "series_id": "EER_EPD2F_PF4_Y35NY_DPG",
+      "record_count": 455,
+      "start_date": "2024-08-12",
+      "end_date": "2026-06-08",
+      "latest_price": 3.497,
+      "price_unit_hint": "USD per gallon",
+      "day_change_pct": -0.002851439977188546,
+      "week_change_pct": -0.015206983948183686,
+      "ma_20": 3.7253,
+      "ma_60": 3.8636833333333334,
+      "z_score_20": -1.187579756317849,
+      "trailing_20d_volatility": 0.03072268296114677,
+      "min_price": 1.589,
+      "max_price": 4.564,
+      "top_shocks": [
+        {
+          "trade_date": "2024-10-18",
+          "price": 2.05,
+          "previous_price": 1.672,
+          "daily_return": 0.2260765550239234,
+          "absolute_daily_return": 0.2260765550239234
+        },
+        {
+          "trade_date": "2024-09-06",
+          "price": 1.722,
+          "previous_price": 1.965,
+          "daily_return": -0.12366412213740463,
+          "absolute_daily_return": 0.12366412213740463
+        },
+        {
+          "trade_date": "2026-03-02",
+          "price": 2.848,
+          "previous_price": 2.538,
+          "daily_return": 0.12214342001576046,
+          "absolute_daily_return": 0.12214342001576046
+        },
+        {
+          "trade_date": "2026-03-23",
+          "price": 4.039,
+          "previous_price": 4.564,
+          "daily_return": -0.11503067484662584,
+          "absolute_daily_return": 0.11503067484662584
+        },
+        {
+          "trade_date": "2026-04-02",
+          "price": 4.362,
+          "previous_price": 3.949,
+          "daily_return": 0.10458343884527735,
+          "absolute_daily_return": 0.10458343884527735
+        },
+        {
+          "trade_date": "2026-03-11",
+          "price": 3.654,
+          "previous_price": 3.309,
+          "daily_return": 0.10426110607434262,
+          "absolute_daily_return": 0.10426110607434262
+        },
+        {
+          "trade_date": "2026-04-08",
+          "price": 3.78,
+          "previous_price": 4.21,
+          "daily_return": -0.10213776722090265,
+          "absolute_daily_return": 0.10213776722090265
+        },
+        {
+          "trade_date": "2026-04-17",
+          "price": 3.343,
+          "previous_price": 3.719,
+          "daily_return": -0.1011024468943264,
+          "absolute_daily_return": 0.1011024468943264
+        },
+        {
+          "trade_date": "2026-03-18",
+          "price": 4.281,
+          "previous_price": 3.916,
+          "daily_return": 0.09320735444330944,
+          "absolute_daily_return": 0.09320735444330944
+        },
+        {
+          "trade_date": "2026-03-09",
+          "price": 3.21,
+          "previous_price": 3.534,
+          "daily_return": -0.09168081494057721,
+          "absolute_daily_return": 0.09168081494057721
+        }
+      ]
+    },
+    {
+      "product": "Propane",
+      "product_id": "EPLLPA",
+      "series": "Propane (Midwest)",
+      "series_id": "EER_EPLLPA_PF4_Y44MB_DPG",
+      "record_count": 452,
+      "start_date": "2024-08-13",
+      "end_date": "2026-06-08",
+      "latest_price": 0.796,
+      "price_unit_hint": "USD per gallon",
+      "day_change_pct": -0.017283950617283966,
+      "week_change_pct": -0.05575326215895603,
+      "ma_20": 0.82625,
+      "ma_60": 0.7864,
+      "z_score_20": -1.1636444481367685,
+      "trailing_20d_volatility": 0.04065791543110075,
+      "min_price": 0.58,
+      "max_price": 0.99,
+      "top_shocks": [
+        {
+          "trade_date": "2025-05-01",
+          "price": 0.725,
+          "previous_price": 0.915,
+          "daily_return": -0.20765027322404378,
+          "absolute_daily_return": 0.20765027322404378
+        },
+        {
+          "trade_date": "2024-09-30",
+          "price": 0.69,
+          "previous_price": 0.588,
+          "daily_return": 0.173469387755102,
+          "absolute_daily_return": 0.173469387755102
+        },
+        {
+          "trade_date": "2026-03-30",
+          "price": 0.835,
+          "previous_price": 0.724,
+          "daily_return": 0.15331491712707182,
+          "absolute_daily_return": 0.15331491712707182
+        },
+        {
+          "trade_date": "2025-12-01",
+          "price": 0.68,
+          "previous_price": 0.605,
+          "daily_return": 0.12396694214876045,
+          "absolute_daily_return": 0.12396694214876045
+        },
+        {
+          "trade_date": "2025-04-04",
+          "price": 0.78,
+          "previous_price": 0.875,
+          "daily_return": -0.10857142857142854,
+          "absolute_daily_return": 0.10857142857142854
+        },
+        {
+          "trade_date": "2026-04-13",
+          "price": 0.77,
+          "previous_price": 0.695,
+          "daily_return": 0.10791366906474831,
+          "absolute_daily_return": 0.10791366906474831
+        },
+        {
+          "trade_date": "2025-04-10",
+          "price": 0.77,
+          "previous_price": 0.7,
+          "daily_return": 0.10000000000000009,
+          "absolute_daily_return": 0.10000000000000009
+        },
+        {
+          "trade_date": "2025-11-21",
+          "price": 0.646,
+          "previous_price": 0.588,
+          "daily_return": 0.09863945578231302,
+          "absolute_daily_return": 0.09863945578231302
+        },
+        {
+          "trade_date": "2026-05-21",
+          "price": 0.855,
+          "previous_price": 0.779,
+          "daily_return": 0.09756097560975603,
+          "absolute_daily_return": 0.09756097560975603
+        },
+        {
+          "trade_date": "2026-01-21",
+          "price": 0.664,
+          "previous_price": 0.605,
+          "daily_return": 0.09752066115702489,
+          "absolute_daily_return": 0.09752066115702489
+        }
+      ]
+    },
+    {
+      "product": "Reformulated Regular Gasoline",
+      "product_id": "EPMRR",
+      "series": "Reformulated Regular Gasoline (LA)",
+      "series_id": "EER_EPMRR_PF4_Y05LA_DPG",
+      "record_count": 454,
+      "start_date": "2024-08-13",
+      "end_date": "2026-06-08",
+      "latest_price": 3.399,
+      "price_unit_hint": "USD per gallon",
+      "day_change_pct": 0.004135893648449109,
+      "week_change_pct": -0.053730512249443224,
+      "ma_20": 3.7214,
+      "ma_60": 3.7447,
+      "z_score_20": -1.3967925761197788,
+      "trailing_20d_volatility": 0.02709569707037844,
+      "min_price": 1.672,
+      "max_price": 4.378,
+      "top_shocks": [
+        {
+          "trade_date": "2025-02-25",
+          "price": 2.112,
+          "previous_price": 2.485,
+          "daily_return": -0.1501006036217303,
+          "absolute_daily_return": 0.1501006036217303
+        },
+        {
+          "trade_date": "2025-10-30",
+          "price": 2.75,
+          "previous_price": 2.428,
+          "daily_return": 0.13261943986820432,
+          "absolute_daily_return": 0.13261943986820432
+        },
+        {
+          "trade_date": "2026-03-02",
+          "price": 2.575,
+          "previous_price": 2.278,
+          "daily_return": 0.130377524143986,
+          "absolute_daily_return": 0.130377524143986
+        },
+        {
+          "trade_date": "2026-02-13",
+          "price": 2.337,
+          "previous_price": 2.636,
+          "daily_return": -0.11342943854324732,
+          "absolute_daily_return": 0.11342943854324732
+        },
+        {
+          "trade_date": "2025-03-03",
+          "price": 2.285,
+          "previous_price": 2.06,
+          "daily_return": 0.10922330097087382,
+          "absolute_daily_return": 0.10922330097087382
+        },
+        {
+          "trade_date": "2025-11-10",
+          "price": 2.49,
+          "previous_price": 2.794,
+          "daily_return": -0.10880458124552607,
+          "absolute_daily_return": 0.10880458124552607
+        },
+        {
+          "trade_date": "2026-01-02",
+          "price": 2.215,
+          "previous_price": 2.0,
+          "daily_return": 0.10749999999999993,
+          "absolute_daily_return": 0.10749999999999993
+        },
+        {
+          "trade_date": "2025-04-10",
+          "price": 2.267,
+          "previous_price": 2.54,
+          "daily_return": -0.10748031496062997,
+          "absolute_daily_return": 0.10748031496062997
+        },
+        {
+          "trade_date": "2025-12-31",
+          "price": 2.0,
+          "previous_price": 1.807,
+          "daily_return": 0.10680686220254569,
+          "absolute_daily_return": 0.10680686220254569
+        },
+        {
+          "trade_date": "2025-09-03",
+          "price": 2.397,
+          "previous_price": 2.65,
+          "daily_return": -0.09547169811320759,
+          "absolute_daily_return": 0.09547169811320759
+        }
+      ]
+    },
+    {
+      "product": "UK Brent Crude Oil",
+      "product_id": "EPCBRENT",
+      "series": "Brent Crude Oil",
+      "series_id": "RBRTE",
+      "record_count": 461,
+      "start_date": "2024-08-12",
+      "end_date": "2026-06-08",
+      "latest_price": 97.46,
+      "price_unit_hint": "USD per barrel",
+      "day_change_pct": 0.0017473532737176225,
+      "week_change_pct": -0.008444399226778029,
+      "ma_20": 104.304,
+      "ma_60": 110.53266666666667,
+      "z_score_20": -0.9770076662291018,
+      "trailing_20d_volatility": 0.030949384957604433,
+      "min_price": 59.93,
+      "max_price": 138.21,
+      "top_shocks": [
+        {
+          "trade_date": "2026-04-17",
+          "price": 98.63,
+          "previous_price": 116.63,
+          "daily_return": -0.1543342193260739,
+          "absolute_daily_return": 0.1543342193260739
+        },
+        {
+          "trade_date": "2026-03-12",
+          "price": 102.38,
+          "previous_price": 90.98,
+          "daily_return": 0.12530226423389745,
+          "absolute_daily_return": 0.12530226423389745
+        },
+        {
+          "trade_date": "2026-03-23",
+          "price": 103.79,
+          "previous_price": 118.42,
+          "daily_return": -0.12354332038507004,
+          "absolute_daily_return": 0.12354332038507004
+        },
+        {
+          "trade_date": "2026-04-08",
+          "price": 122.11,
+          "previous_price": 138.21,
+          "daily_return": -0.11648940018811958,
+          "absolute_daily_return": 0.11648940018811958
+        },
+        {
+          "trade_date": "2026-05-06",
+          "price": 103.7,
+          "previous_price": 114.51,
+          "daily_return": -0.09440223561261027,
+          "absolute_daily_return": 0.09440223561261027
+        },
+        {
+          "trade_date": "2026-03-18",
+          "price": 118.09,
+          "previous_price": 108.39,
+          "daily_return": 0.08949165052126583,
+          "absolute_daily_return": 0.08949165052126583
+        },
+        {
+          "trade_date": "2026-03-05",
+          "price": 88.59,
+          "previous_price": 81.56,
+          "daily_return": 0.08619421284943601,
+          "absolute_daily_return": 0.08619421284943601
+        },
+        {
+          "trade_date": "2026-04-07",
+          "price": 138.21,
+          "previous_price": 127.61,
+          "daily_return": 0.08306559047096629,
+          "absolute_daily_return": 0.08306559047096629
+        },
+        {
+          "trade_date": "2026-03-02",
+          "price": 77.24,
+          "previous_price": 71.32,
+          "daily_return": 0.08300616937745377,
+          "absolute_daily_return": 0.08300616937745377
+        },
+        {
+          "trade_date": "2026-03-06",
+          "price": 95.74,
+          "previous_price": 88.59,
+          "daily_return": 0.0807088836211761,
+          "absolute_daily_return": 0.0807088836211761
+        }
+      ]
+    },
+    {
+      "product": "WTI Crude Oil",
+      "product_id": "EPCWTI",
+      "series": "WTI Crude Oil",
+      "series_id": "RWTC",
+      "record_count": 454,
+      "start_date": "2024-08-13",
+      "end_date": "2026-06-08",
+      "latest_price": 95.0,
+      "price_unit_hint": "USD per barrel",
+      "day_change_pct": 0.007209499575911863,
+      "week_change_pct": -0.010004168403501395,
+      "ma_20": 100.261,
+      "ma_60": 99.775,
+      "z_score_20": -0.8631007352650416,
+      "trailing_20d_volatility": 0.0339795604171908,
+      "min_price": 55.44,
+      "max_price": 114.58,
+      "top_shocks": [
+        {
+          "trade_date": "2026-04-08",
+          "price": 96.17,
+          "previous_price": 114.58,
+          "daily_return": -0.1606737650549834,
+          "absolute_daily_return": 0.1606737650549834
+        },
+        {
+          "trade_date": "2026-03-06",
+          "price": 90.77,
+          "previous_price": 80.88,
+          "daily_return": 0.12227992087042533,
+          "absolute_daily_return": 0.12227992087042533
+        },
+        {
+          "trade_date": "2026-03-10",
+          "price": 83.71,
+          "previous_price": 94.65,
+          "daily_return": -0.11558372952984693,
+          "absolute_daily_return": 0.11558372952984693
+        },
+        {
+          "trade_date": "2026-04-02",
+          "price": 113.23,
+          "previous_price": 101.9,
+          "daily_return": 0.11118743866535817,
+          "absolute_daily_return": 0.11118743866535817
+        },
+        {
+          "trade_date": "2026-04-17",
+          "price": 85.91,
+          "previous_price": 96.46,
+          "daily_return": -0.10937176031515652,
+          "absolute_daily_return": 0.10937176031515652
+        },
+        {
+          "trade_date": "2026-03-12",
+          "price": 95.61,
+          "previous_price": 86.8,
+          "daily_return": 0.1014976958525346,
+          "absolute_daily_return": 0.1014976958525346
+        },
+        {
+          "trade_date": "2026-03-23",
+          "price": 89.33,
+          "previous_price": 98.71,
+          "daily_return": -0.09502583324891091,
+          "absolute_daily_return": 0.09502583324891091
+        },
+        {
+          "trade_date": "2026-05-20",
+          "price": 101.69,
+          "previous_price": 112.09,
+          "daily_return": -0.09278258542242845,
+          "absolute_daily_return": 0.09278258542242845
+        },
+        {
+          "trade_date": "2026-03-05",
+          "price": 80.88,
+          "previous_price": 74.58,
+          "daily_return": 0.08447304907481895,
+          "absolute_daily_return": 0.08447304907481895
+        },
+        {
+          "trade_date": "2025-06-23",
+          "price": 69.36,
+          "previous_price": 75.72,
+          "daily_return": -0.08399366085578447,
+          "absolute_daily_return": 0.08399366085578447
+        }
+      ]
+    }
+  ],
+  "source_csv": "C:\\Users\\USER\\Documents\\Energy Kaggle Agent\\.downloads\\wti_crude_oil_prices\\eia_energy_prices.csv"
+}

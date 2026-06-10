@@ -1,0 +1,87 @@
+{
+  "source_csv": "C:\\Users\\USER\\Documents\\Energy Kaggle Agent\\.downloads\\wti_crude_oil_prices\\eia_energy_prices.csv",
+  "row_count": 5000,
+  "product_count": 9,
+  "products": [
+    [
+      "No 2 Diesel Low Sulfur (0-15 ppm)",
+      910
+    ],
+    [
+      "Conventional Regular Gasoline",
+      908
+    ],
+    [
+      "UK Brent Crude Oil",
+      461
+    ],
+    [
+      "Kerosene-Type Jet Fuel",
+      455
+    ],
+    [
+      "No 2 Fuel Oil / Heating Oil",
+      455
+    ],
+    [
+      "Reformulated Regular Gasoline",
+      454
+    ],
+    [
+      "WTI Crude Oil",
+      454
+    ],
+    [
+      "Propane",
+      452
+    ],
+    [
+      "Carb Diesel",
+      451
+    ]
+  ],
+  "start_date": "2024-08-12",
+  "end_date": "2026-06-08",
+  "preview": [
+    {
+      "trade_date": "2026-06-08",
+      "product": "UK Brent Crude Oil",
+      "product_id": "EPCBRENT",
+      "series": "Brent Crude Oil",
+      "series_id": "RBRTE",
+      "price": 97.46
+    },
+    {
+      "trade_date": "2026-06-05",
+      "product": "UK Brent Crude Oil",
+      "product_id": "EPCBRENT",
+      "series": "Brent Crude Oil",
+      "series_id": "RBRTE",
+      "price": 97.29
+    },
+    {
+      "trade_date": "2026-06-04",
+      "product": "UK Brent Crude Oil",
+      "product_id": "EPCBRENT",
+      "series": "Brent Crude Oil",
+      "series_id": "RBRTE",
+      "price": 98.98
+    },
+    {
+      "trade_date": "2026-06-03",
+      "product": "UK Brent Crude Oil",
+      "product_id": "EPCBRENT",
+      "series": "Brent Crude Oil",
+      "series_id": "RBRTE",
+      "price": 101.69
+    },
+    {
+      "trade_date": "2026-06-02",
+      "product": "UK Brent Crude Oil",
+      "product_id": "EPCBRENT",
+      "series": "Brent Crude Oil",
+      "series_id": "RBRTE",
+      "price": 98.49
+    }
+  ]
+}
